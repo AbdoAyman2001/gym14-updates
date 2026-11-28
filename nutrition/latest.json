@@ -1,7 +1,7 @@
 {
-  "version": "2026.11.28-n12",
-  "native": 1,
-  "url": "https://raw.githubusercontent.com/AbdoAyman2001/gym14-updates/main/nutrition/bundles/2026.11.28-n12.zip",
-  "checksum": "52a40e24ea50da3fb8509ca6ac5af0c95485d12cc90426550ac1c5301754f5b1",
+  "version": "2026.11.28-n13",
+  "native": 2,
+  "url": "https://raw.githubusercontent.com/AbdoAyman2001/gym14-updates/main/nutrition/bundles/2026.11.28-n13.zip",
+  "checksum": "5553293ece540a6775b28a08f539462caffe4e2617485a385ef4ae0b2f3b5849",
   "apk": "https://raw.githubusercontent.com/AbdoAyman2001/gym14-updates/main/apk/nutrition.apk"
 }
